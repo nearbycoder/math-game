@@ -16,6 +16,7 @@ import {
   Sparkles,
   BookOpen,
   Palette,
+  Coffee,
 } from 'lucide-react'
 import type { GameState, SessionState, PlayerProfile } from '@/lib/types'
 import {
@@ -472,6 +473,15 @@ function DashboardScreen({ gameState, xpProgress, xpForNextLevel, setSelectedCat
           >
             <RotateCcw className="w-3.5 h-3.5" /> Reset Progress
           </button>
+          <a
+            href="https://buymeacoffee.com/nearbycoder"
+            target="_blank"
+            rel="noreferrer"
+            className="mt-4 text-xs inline-flex items-center gap-1"
+            style={{ color: t.textMuted }}
+          >
+            <Coffee className="w-3.5 h-3.5" aria-hidden="true" /> Buy me a coffee
+          </a>
         </div>
       </div>
     </div>
